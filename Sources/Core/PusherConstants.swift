@@ -26,7 +26,7 @@ public enum Pusher {
     /// Recent bulletin contents scanned by loop prevention.
     public static let loopPreventionWindow = 25
     /// Repeats of the same content needed to block a notification.
-    public static let loopPreventionThreshold = 10
+    public static let loopPreventionThreshold = 100
     /// Delay between transport-level retries, in seconds.
     public static let delayBetweenRetries: TimeInterval = 3
 
